@@ -1,0 +1,11 @@
+function greet(){
+    console.log("Hello");
+}
+
+greet();
+
+const greetUser = function(user){
+    console.log("Hello "+user);
+};
+
+greetUser("Sachin");
